@@ -1,10 +1,12 @@
 # Video-Auto-Detext
 
-自动分析后期添加字幕（含背景框），自动过滤掉背景自带文字（课本字、包装字、招牌字等），基于diffueraser擦除后期字幕（含背景框）。
+自动分析后期添加字幕（含背景框），自动过滤掉背景自带文字（课本字、包装字、招牌字等），
+这个库提供基于[DiffuEraser]([DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser))的擦除能力供大家体验试玩。
+我们的自研擦除模型并无开源计划（见对比）。
 
 ---
 
-# 直出运行效果
+# DiffuEraser运行效果
 
 
 
@@ -20,8 +22,9 @@
 </p>
 
 
-# 优化方法（未开源）
-现实场景下，现有开源模型几乎无法实现准确的擦除。我们通过很多实验优化，把算法效果提升了不少。展示一些效果对比：
+# 自研模型对比
+对于现实视频数据，已有开源模型（包括diffueraser/bernini/svor等）几乎无法实现精细擦除，时序稳定问题和细节瑕疵很多，速度也慢。
+我们通过很多实验优化，把算法效果以及速度提升了不少，能在12GB显卡上以少步落地。展示一些效果对比：
 
 ### RTX 5070-12GB
 <p align="center">
@@ -32,16 +35,17 @@
 <img src="docs/new_sol/badcaseop_5.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_6.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_7.jpg" alt="演示">
-<img src="docs/new_sol/badcaseop_8.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_9.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_10.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_11.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_12.jpg" alt="演示">
 </p>
 
-### PRO 6000-96GB
+### 视频对比
 <p align="center">
-<img src="docs/video7_minimax_h3.jpg" alt="演示">
+<img src="docs/compare/compare1.gif" alt="演示">
+<img src="docs/compare/compare2.gif" alt="演示">
+<img src="docs/compare/compare3.gif" alt="演示">
 </p>
 
 
