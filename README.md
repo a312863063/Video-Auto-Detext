@@ -1,7 +1,7 @@
 # Video-Auto-Detext
 
 自动分析后期添加字幕（含背景框），自动过滤掉背景自带文字（课本字、包装字、招牌字等），
-这个库提供基于[DiffuEraser]([DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser))的擦除能力供大家体验试玩。
+这个库提供基于[DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)的擦除能力供大家体验试玩。
 我们的自研擦除模型并无开源计划（见对比）。
 
 ---
