@@ -232,6 +232,7 @@ This code is based on [DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)
 QQ：312863063
 
 #### 更多自研效果
+<a id="bottom"></a>
 <img src="docs/welcome_detext1.jpg" alt="演示">
 <img src="docs/welcome_detext3.jpg" alt="演示">
 <img src="docs/welcome_detext4.jpg" alt="演示">
@@ -239,5 +240,5 @@ QQ：312863063
 <img src="docs/welcome_detext5.jpg" alt="演示">
 视频效果可在<a href="https://www.seeprettyface.com">我的博客</a>查看
 
-<a id="bottom"></a>
+
 
