@@ -1,32 +1,14 @@
 # Video-Auto-Detext
 
 自动分析后期添加字幕（含背景框），自动过滤掉背景自带文字（课本字、包装字、招牌字等），
-这个库提供基于[DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)的擦除能力供大家体验试玩。
-我们的<b>自研擦除模型并无开源计划</b>（见对比）。
+这个库只提供基于[DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)的擦除能力供大家体验试玩。
+我们的自研擦除模型并无开源计划（见下方效果）：
+<img src="docs/welcome_detext1.jpg" alt="演示">
+<img src="docs/welcome_detext3.jpg" alt="演示">
+<img src="docs/welcome_detext4.jpg" alt="演示">
+视频效果可在<a href="https://www.seeprettyface.com">我的博客</a>查看
 
----
-
-# DiffuEraser运行效果
-
-
-
-#### 测试素材收集自短视频平台，仅作实际场景下效果测试。测试素材不随仓库公开，请自备测试数据。
-
-<p align="center">
-<img src="docs/video9.gif" alt="演示">
-<img src="docs/video10.gif" alt="演示">
-<img src="docs/video12.gif" alt="演示">
-<img src="docs/video1.gif" alt="演示">
-<img src="docs/video11.gif" alt="演示">
-<img src="docs/video7.gif" alt="演示">
-</p>
-
-
-# 自研模型对比
-对于现实视频数据，已有开源模型（包括diffueraser/bernini/svor等）几乎无法实现精细擦除，时序稳定问题和细节瑕疵很多，速度也慢。
-我们通过很多实验优化，把算法效果以及速度提升了不少，能在12GB显卡上以少步落地。展示一些效果对比：
-
-### RTX 5070-12GB
+### 新旧算法细节对比
 <p align="center">
 <img src="docs/new_sol/badcaseop_1.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_2.jpg" alt="演示">
@@ -39,13 +21,18 @@
 <img src="docs/new_sol/badcaseop_10.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_11.jpg" alt="演示">
 <img src="docs/new_sol/badcaseop_12.jpg" alt="演示">
-</p>
-
-### 视频对比
-<p align="center">
 <img src="docs/compare/compare1.gif" alt="演示">
 <img src="docs/compare/compare2.gif" alt="演示">
-<img src="docs/compare/compare3.gif" alt="演示">
+</p>
+
+---
+
+# 正文
+#### 测试素材收集自短视频平台，仅作实际场景下效果测试。本库基于DiffuEraser测试。
+<p align="center">
+<img src="docs/video9.gif" alt="演示">
+<img src="docs/video10.gif" alt="演示">
+<img src="docs/video12.gif" alt="演示">
 </p>
 
 
