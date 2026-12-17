@@ -2,11 +2,7 @@
 
 自动分析后期添加字幕（含背景框），自动过滤掉背景自带文字（课本字、包装字、招牌字等），
 这个库只提供基于[DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)的擦除能力供大家体验试玩。
-我们的自研擦除模型并无开源计划（见下方效果）：
-<img src="docs/welcome_detext1.jpg" alt="演示">
-<img src="docs/welcome_detext3.jpg" alt="演示">
-<img src="docs/welcome_detext4.jpg" alt="演示">
-视频效果可在<a href="https://www.seeprettyface.com">我的博客</a>查看
+我们的自研擦除模型并无开源计划（对比如下，更多效果见最底部）。
 
 ### 新旧算法细节对比
 <p align="center">
@@ -234,3 +230,10 @@ This code is based on [DiffuEraser](https://github.com/lixiaowen-xw/DiffuEraser)
 大模型时代下能实现的创新AI应用数不胜数，欢迎交流
 
 QQ：312863063
+
+#### 更多自研效果
+<img src="docs/welcome_detext1.jpg" alt="演示">
+<img src="docs/welcome_detext3.jpg" alt="演示">
+<img src="docs/welcome_detext4.jpg" alt="演示">
+视频效果可在<a href="https://www.seeprettyface.com">我的博客</a>查看
+
